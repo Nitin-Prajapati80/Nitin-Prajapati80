@@ -43,12 +43,23 @@
 
 ---
 
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nitin-Prajapati80&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin-Prajapati80&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <a href="https://github.com/Nitin-Prajapati80">
+    <img src="https://github-stats-extended.vercel.app/api?username=Nitin-Prajapati80&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Nitin-Prajapati80">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nitin-Prajapati80&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  </a>
+</p>
+
 
 ---
 
